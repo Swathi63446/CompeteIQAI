@@ -1,0 +1,20 @@
+# Environment & Secrets
+.env
+.env.*
+*.env
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit / IDE / OS
+.streamlit/secrets.toml
+.vscode/
+.DS_Store
+Thumbs.db

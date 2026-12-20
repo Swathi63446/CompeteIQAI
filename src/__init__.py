@@ -1,0 +1,1 @@
+"""LaunchLens — Automated Competitive Intelligence Multi-Agent System."""

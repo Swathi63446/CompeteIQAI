@@ -1,0 +1,9 @@
+langgraph
+langchain-core
+langchain-google-genai
+langchain-mcp-adapters
+mcp
+pydantic
+python-dotenv
+streamlit
+typing-extensions
